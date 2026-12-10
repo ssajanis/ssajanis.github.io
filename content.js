@@ -18,7 +18,7 @@ const HERO = {
     "GTM Data Platform"
   ],
   rotateIntervalMs: 2000,
-  description:    "PhD in Marketing. Nine years building GTM systems inside B2B SaaS. Most recently powering 7x revenue growth at Kibo, from $6M to $43M in ARR, by treating revenue operations as a product, not a back-office function.",
+  description:    "PhD in Marketing. Nine years building GTM systems inside B2B SaaS. Most recently powering 7x revenue growth at Kibo, from $6M to $40M in ARR, by treating revenue operations as a product, not a back-office function.",
   primaryCTA:     { label: "Email me",          href: "mailto:ssajan.is@gmail.com" },
   secondaryCTA:   { label: "View case studies", href: "#the-work" },
   linkedInURL:    "https://www.linkedin.com/in/sajan-vaidhyanathan-80b47988/",
@@ -155,9 +155,9 @@ const WORK_EXPERIENCE = [
     dates: "Sept 2023 to Present", location: "Chennai, India (Remote)",
     summary: "Running RevOps and MarOps for Kibo, leading a team of 4 and owning the full GTM tech ecosystem. Powering 7x revenue growth from $6M to $43M ARR. Building the agentic AI systems that drive execution across Marketing, Sales, and Customer Success.",
     accomplishments: [
-      { headline: "Invisible Pipeline Engine.", detail: "Monitors intent signals from the web (funding rounds, leadership hires, competitor churn, job postings) to identify future buyers 6 to 12 months early. Sources ~20% of pipeline from early signal detection." },
-      { headline: "5 custom Marketing tools.", detail: "Including a Customer Economics Engine for true LTV (acquisition cost, support burden, expansion revenue) and a Negative Persona Engine that cuts wasted outreach by ~15%." },
-      { headline: "Agentic GTM + Systems leadership.", detail: "Built a 4-person Ops team supporting Marketing and Sales. Renegotiated vendor contracts across 20+ tools, saving $180K annually. Project manage external agencies aligned to Kibo's GTM goals." }
+      { headline: "Signal-based Pipeline Engine", detail: "Built a multi-thread signal-based agentic engine using HubSpot, Clay, and 6Sense that monitors funding rounds, leadership hires, competitor churn, and job postings, flagging future buyers 6 to 12 months before they enter the market. It can account for about 20% of pipeline." },
+      { headline: "AI agents in production", detail: "Deployed 20+ AI agents across three workflows: CRM hygiene and call-to-CRM updates, intent-driven nurture and signal monitoring, and campaign attribution and UTM hygiene." },
+      { headline: "Revenue data infrastructure", detail: "Unified CRM, Google Analytics, and ad platform data in BigQuery and built Looker reporting for planning, forecasting, and leadership visibility." }
     ],
     responsibilities: [
       { headline: "GTM Tech Stack Roadmap.", detail: "Own evaluation, purchase, and implementation of 20+ tools including HubSpot, ZoomInfo, Clay, Hockeystack, Gong, n8n, Outreach, Tableau, 6Sense, and Regie." },
