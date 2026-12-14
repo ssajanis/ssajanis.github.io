@@ -10,7 +10,7 @@ export const HERO = {
     'Growth',
   ],
   name: 'Sajan Vaidhyanathan',
-  role: 'Revenue & Marketing Operations Leader',
+  role: 'Head of Revenue & Marketing Operations',
   rotatingPrefix: "I'm building",
   rotatingWords: [
     'Agentic GTM Systems',
@@ -26,7 +26,7 @@ export const HERO = {
   ],
   rotateIntervalMs: 2000,
   description:
-    "I've spent 9+ years building GTM systems for B2B technology companies, from setting up CRMs from scratch to scaling marketing operations through hypergrowth. Today I lead Revenue and Marketing Operations at Kibo, where I own the systems behind growth from $6M to $40M+ ARR. I built the RevOps function from zero, run a 43+ tool stack with 20+ AI agents in production, and partner with the CMO and CRO on Techstack, Forecasting, Territory Design and Capacity modeling. I treat revenue operations as a product, not a back-office function. My PhD is in Marketing Analytics.",
+    "I've spent 9+ years building GTM systems for B2B technology companies, from setting up CRMs from scratch to scaling marketing operations through hypergrowth. Today I head Revenue and Marketing Operations at Kibo, where I own the systems behind growth from $6M to $40M+ ARR. I built the RevOps function from zero, run a 43+ tool stack with 20+ AI agents in production, and partner with the CMO and CRO on Techstack, Forecasting, Territory Design and Capacity modeling. I treat revenue operations as a product, not a back-office function. My PhD is in Marketing Analytics.",
   primaryCTA:   { label: 'Email me',          href: 'mailto:ssajan.is@gmail.com' },
   secondaryCTA: { label: 'View case studies', href: '#the-work' },
   linkedInURL:  'https://www.linkedin.com/in/sajan-vaidhyanathan-80b47988/',
