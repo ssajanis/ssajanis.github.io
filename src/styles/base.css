@@ -493,9 +493,6 @@ details > summary:hover { background: var(--surface-2); }
   line-height: 1.65;
   max-width: 620px;
   margin-bottom: 2.5rem;
-  text-align: justify;
-  hyphens: auto;
-  -webkit-hyphens: auto;
   -webkit-mask-image: none;
   mask-image: none;
   background: none;
