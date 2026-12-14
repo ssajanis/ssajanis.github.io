@@ -11,7 +11,7 @@ export const HERO = {
   ],
   name: 'Sajan Vaidhyanathan',
   role: 'Head of Revenue & Marketing Operations',
-  rotatingPrefix: "I'm building",
+  rotatingPrefix: "I've built",
   rotatingWords: [
     'Agentic GTM Systems',
     'Pipeline Engines',
